@@ -1,0 +1,41 @@
+AI娘合集 V2 (aigrils(anima) V2.safetensors) 提示词速查
+来源：https://civitai.com/models/3031455?modelVersionId=3479861
+适用底模：Anima（建议 LoraLoaderModelOnly 权重 0.8）
+Anima Turbo v1.2b 参数：Steps 8-12 / CFG 1.0 / Sampler euler / Scheduler simple
+
+=== 通用负向提示词 ===
+worst quality, low quality, score_1, score_2, score_3, blurry, jpeg artifacts, chromatic aberration, extra limbs, bad anatomy
+
+=== 01 DeepSeek · 鲸鱼娘 ===
+deepseek, 1girl, solo, blue hair, gradient hair, very long hair, wavy hair, ahoge, blue eyes, fins, cetacean tail, medium breasts, maid headdress, blue ribbon, white blouse, frilled collar, black bowtie, blue gem, blue corset, buttons, white detached sleeves, maid apron, whale, blue skirt, blue overskirt, gold embroidery, white pantyhose, blue mary janes
+
+=== 01B DeepSeek · 鲸鱼娘（Q版冬装一） ===
+deepseek, 1girl, solo, blue hair, gradient hair, blue eyes, ahoge, fins, cetacean tail, chibi, flat chest, earmuffs, snowflake hair ornament, blue ribbon hair bow, fur collar, long coat, fur trim, snowflakes, whale, pom pom (clothes), gloves, frills, shoes, ribbon
+
+=== 01C DeepSeek · 鲸鱼娘（Q版冬装二） ===
+deepseek, 1girl, solo, blue hair, gradient hair, blue eyes, ahoge, fins, cetacean tail, chibi, flat chest, whale hood, whale, stuffed toy, fur trim, striped scarf, winter dress, snowflakes, pom pom (clothes), frills, leg warmers, shoes, ribbon
+
+=== 02 Qwen · 通义千问娘 ===
+qwen, 1girl, solo, blue hair, very long hair, single braid, purple eyes, medium breasts, mini hat, hat ornament, braid bow, blue tassel, gold earrings, white mandarin collar shirt, china dress, chinese knot, blue purple shawl, wide sleeves, blue gem pendant, white gloves, white long skirt, blue purple overskirt, blue high heels, anklet
+
+=== 03 GLM · 智谱娘（阔耳狐娘） ===
+glm, 1girl, solo, black hair, very long hair, black eyes, fox ears, fox tail, small breasts, sleep mask, z hair ornament, hair bell, white lace headdress, tassel, white blouse, frilled sleeves, frilled collar, black ribbon, black corset, white gem, chain, black long skirt, frills, white pleated skirt, white lace-up boots, black toe
+
+=== 04 Kimi · 月之暗面娘 ===
+kimi, 1girl, solo, grey hair, light blue hair, gradient hair, very long hair, blue eyes, medium breasts, white frilled headdress, navy hair bow, silver crescent, rainbow triangle, musical note, k hair ornament, white high-collar blouse, collar, k pendant, silver chain, star print, cape, frilled skirt, rainbow, book pendant, flute, white pantyhose, navy mary janes
+
+=== 05 GPT · 白龙娘 ===
+gpt, 1girl, solo, white hair, very long hair, ahoge, purple eyes, dragon horns, dragon wings, dragon tail, scales, medium breasts, flower knot, tassel, earrings, white dress, off shoulder, bare shoulders, gem, detached sleeves, long dress, side slit, frills, white high heels, tassel anklet
+
+=== 06 Claude · Anthropic 娘 ===
+claude, 1girl, solo, orange hair, very long hair, orange eyes, medium breasts, flower hair ornament, hair ribbon, tassel earrings, white frilled blouse, collar, ascot, flower brooch, capelet, belt, gold chain, gold tassel, floral print, white long skirt, black overskirt, orange overskirt, embroidery, frills, white lace-up boots
+
+=== 07 Gemini · 四角星猫耳娘 ===
+gemini, 1girl, solo, blue hair, purple hair, gradient hair, very long hair, hair bun, double bun, ahoge, heterochromia, red eyes, yellow eyes, cat ears, cat tail, small breasts, star hair ornament, star earrings, crop top, star ornament, white wide sleeves, purple belt, shorts, frills, star thigh strap, white loose socks, purple platform footwear
+
+=== 08 Grok · 吸血鬼大小姐 ===
+grok, 1girl, solo, blonde hair, very long hair, twintails, ahoge, blue eyes, slit pupils, pointy ears, fangs, vampire, medium breasts, black crown, gold crescent, gold ring, bat wings, black hair bow, black dress, wine red high collar, black lace choker, off shoulder, gold chain, high-low skirt, red lining, frills, thigh strap, black pantyhose, black mary janes
+
+=== 多人互动建议格式（3人以内较稳定）===
+deepseek:xxx, claude:xxx, both:xxx, scene:xxx
+（写在最前面的角色通常会优先出现在画面左侧）
